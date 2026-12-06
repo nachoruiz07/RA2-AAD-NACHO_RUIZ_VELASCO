@@ -1,0 +1,6 @@
+# Copiar este archivo como config.properties
+# Introducir los datos de conexion correspondientes
+
+db.url=jdbc:mariadb://localhost:3308/ad_ra2
+db.user=TU_USUARIO
+db.password=TU_CONTRASENA

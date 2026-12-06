@@ -28,3 +28,11 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+# Credenciales de la base de datos
+config.properties
+
+# IntelliJ y compilacion
+.idea/
+out/
+*.iml
